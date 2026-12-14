@@ -1,4 +1,5 @@
 
+
 # Hi, I am Lim Chia Chun
 
 **Software Developer | Kuala Lumpur, Malaysia**
@@ -12,6 +13,9 @@ business operations, and solves practical problems.
 
 I am open to full-time opportunities in automation,
 backend development, and system integration.
+
+My long-term goal is to specialize in DevOps
+and infrastructure automation.
 
 ## Technical Skills
 
@@ -48,8 +52,9 @@ backend development, and system integration.
 
 November 2024 – March 2025
 
-- Automated sales forecasts and reports.
-- Set up automated data feeds, error logs, and email alerts.
+- Automated sales forecasting and reporting workflows.
+- Implemented automated data feeds and email delivery as part of the sales workflow.
+- Modified SQL queries to meet business reporting requirements.
 - Cleaned and checked CRM data for business dashboards.
 - Used Google Apps Script, Google Sheets, and Looker Studio.
 
@@ -69,7 +74,7 @@ November 2024 – March 2025
 
 ## Education
 
-- **42 Kuala Lumpur** — Core Programme (Nov 2025 – Present)
+- **42 Kuala Lumpur** — Core Programme (Oct 2025 – Present)
 - **HELP University** — Bachelor of Psychology (2014 – 2018)
 
 ## Current Learning Goals
@@ -77,12 +82,13 @@ November 2024 – March 2025
 - Improve my TypeScript skills.
 - Learn Bash for scripting and automation.
 - Learn Go for backend development.
+- Develop skills in Linux, containers, and CI/CD.
 - Build practical software that solves business problems.
 
 ## Contact
 
 - Based in Kuala Lumpur, Malaysia.
-- Open to full-time software development opportunities.
+- [Connect with me on LinkedIn](https://www.linkedin.com/in/lim-chia-chun/)
 
 
 <!--
